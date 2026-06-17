@@ -1,0 +1,10 @@
+{
+  "name": "ocr-htr-marker",
+  "private": true,
+  "scripts": {
+    "start": "concurrently --prefix \"[{name}]\" --names \"бек,фронт\" -c \"yellow,cyan\" \"cd backend && npm start\" \"cd frontend && npm start\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
