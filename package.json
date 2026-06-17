@@ -2,6 +2,8 @@
   "name": "ocr-htr-marker",
   "private": true,
   "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install && cd .. && npm install",
+    "postinstall": "cd backend && npm install && cd ../frontend && npm install",
     "start": "concurrently --prefix \"[{name}]\" --names \"бек,фронт\" -c \"yellow,cyan\" \"cd backend && npm start\" \"cd frontend && npm start\""
   },
   "devDependencies": {
